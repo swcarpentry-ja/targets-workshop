@@ -193,7 +193,7 @@ tar_plan(
 ✔ combined_predictions completed [4.1s, 24.39 kB]
 ✔ species_summary completed [12.1s, 1.11 kB]
 ✔ species_predictions completed [12s, 25.84 kB]
-✔ ended pipeline [21.3s, 8 completed, 4 skipped]
+✔ ended pipeline [21.4s, 8 completed, 4 skipped]
 ```
 
 各ターゲット（または分岐したターゲットの各ブランチ）のビルドに約4秒かかっていることに注目してください。

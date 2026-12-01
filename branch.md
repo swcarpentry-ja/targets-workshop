@@ -76,7 +76,7 @@ tar_plan(
 ``` output
 + combined_model dispatched
 ✔ combined_model completed [2ms, 11.22 kB]
-✔ ended pipeline [196ms, 1 completed, 3 skipped]
+✔ ended pipeline [201ms, 1 completed, 3 skipped]
 ```
 
 モデルを見てみましょう。`broom` パッケージの `glance()` 関数を、パッケージ全体を読み込まずに済むよう `broom::glance()` と書いて使用します（`::` 記法は、関数がどのパッケージのものかを指定します）。これは base R の `summary()` とは異なり、出力をティブル（データフレームの tidyverse 相当）として返します。後で見るように、これは下流の分析に非常に便利です。
@@ -142,20 +142,20 @@ tar_plan(
 
 ``` output
 + adelie_model dispatched
-✔ adelie_model completed [19ms, 6.48 kB]
+✔ adelie_model completed [20ms, 6.48 kB]
 + gentoo_model dispatched
-✔ gentoo_model completed [2ms, 5.90 kB]
+✔ gentoo_model completed [3ms, 5.90 kB]
 + chinstrap_model dispatched
 ✔ chinstrap_model completed [2ms, 4.54 kB]
 + combined_summary dispatched
-✔ combined_summary completed [118ms, 350 B]
+✔ combined_summary completed [134ms, 350 B]
 + adelie_summary dispatched
-✔ adelie_summary completed [3ms, 350 B]
+✔ adelie_summary completed [4ms, 350 B]
 + gentoo_summary dispatched
 ✔ gentoo_summary completed [3ms, 350 B]
 + chinstrap_summary dispatched
 ✔ chinstrap_summary completed [3ms, 351 B]
-✔ ended pipeline [462ms, 7 completed, 4 skipped]
+✔ ended pipeline [526ms, 7 completed, 4 skipped]
 ```
 
 モデルの一つのサマリーを見てみましょう：
@@ -231,12 +231,12 @@ tar_plan(
 
 ``` output
 + combined_summary dispatched
-✔ combined_summary completed [71ms, 350 B]
+✔ combined_summary completed [72ms, 350 B]
 + species_name dispatched
 ✔ species_name completed [3ms, 76 B]
 + species_summary declared [3 branches]
-✔ species_summary completed [90ms, 1.05 kB]
-✔ ended pipeline [425ms, 5 completed, 3 skipped]
+✔ species_summary completed [108ms, 1.05 kB]
+✔ ended pipeline [448ms, 5 completed, 3 skipped]
 ```
 
 メッセージには、`species_summary` が3つのブランチで「宣言」され、その後完了したと表示されています。
@@ -334,10 +334,10 @@ model_glance <- function(penguins_data) {
 
 ``` output
 + combined_summary dispatched
-✔ combined_summary completed [99ms, 371 B]
+✔ combined_summary completed [101ms, 371 B]
 + species_summary declared [3 branches]
-✔ species_summary completed [90ms, 1.11 kB]
-✔ ended pipeline [445ms, 4 completed, 4 skipped]
+✔ species_summary completed [109ms, 1.11 kB]
+✔ ended pipeline [468ms, 4 completed, 4 skipped]
 ```
 
 今回は、`species_summary` をロードすると、各行がどの種に対応しているかを知ることができます（`mutate()` の `.before = 1` により、他の列より前に表示されます）。

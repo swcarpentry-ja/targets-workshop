@@ -98,12 +98,12 @@ tar_plan(
 
 ``` output
 + penguins_csv_file dispatched
-✔ penguins_csv_file completed [108ms, 74 B]
+✔ penguins_csv_file completed [111ms, 74 B]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [123ms, 10.40 kB]
+✔ penguins_data_raw completed [127ms, 10.40 kB]
 + penguins_data dispatched
-✔ penguins_data completed [22ms, 1.49 kB]
-✔ ended pipeline [658ms, 3 completed, 0 skipped]
+✔ penguins_data completed [23ms, 1.49 kB]
+✔ ended pipeline [721ms, 3 completed, 0 skipped]
 ```
 
 この方法は、方法1で時々経験するかもしれない遅延を回避します。
@@ -138,12 +138,12 @@ tar_plan(
 
 ``` output
 + penguins_csv_file dispatched
-✔ penguins_csv_file completed [0ms, 74 B]
+✔ penguins_csv_file completed [1ms, 74 B]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [187ms, 10.40 kB]
+✔ penguins_data_raw completed [192ms, 10.40 kB]
 + penguins_data dispatched
-✔ penguins_data completed [72ms, 1.49 kB]
-✔ ended pipeline [674ms, 3 completed, 0 skipped]
+✔ penguins_data completed [80ms, 1.49 kB]
+✔ ended pipeline [738ms, 3 completed, 0 skipped]
 ```
 
 これは、すべてのパッケージを読み込むよりもメモリ効率が良い場合があります。なぜなら、ワークフローの通常の実行中にすべてのターゲットが常に作成されるわけではないからです。
@@ -188,12 +188,12 @@ clean_penguin_data <- function(penguins_data_raw) {
 
 ``` output
 + penguins_csv_file dispatched
-✔ penguins_csv_file completed [0ms, 74 B]
+✔ penguins_csv_file completed [1ms, 74 B]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [180ms, 10.40 kB]
+✔ penguins_data_raw completed [188ms, 10.40 kB]
 + penguins_data dispatched
-✔ penguins_data completed [50ms, 1.49 kB]
-✔ ended pipeline [629ms, 3 completed, 0 skipped]
+✔ penguins_data completed [56ms, 1.49 kB]
+✔ ended pipeline [680ms, 3 completed, 0 skipped]
 ```
 
 このアプローチの利点は、すべての関数の起源が明確になることです。例えば、GitHub でソースを見たりすることで、すぐに関数がどこから来ているかを知ることができます。
