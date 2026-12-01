@@ -389,7 +389,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>外部ファイルの取り扱い</h1>
-        <p>Last updated on 2026-11-27 |
+        <p>Last updated on 2026-12-01 |
 
         <a href="https://github.com/swcarpentry-ja/targets-workshop/edit/main/episodes/files.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -430,7 +430,7 @@
 <button class="accordion-button instructor-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInstructor1" aria-expanded="false" aria-controls="collapseInstructor1">
   <h3 class="accordion-header" id="headingInstructor1">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="edit-2"></i></div> Instructor Note </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
 <div class="accordion-body">
 <p>エピソードの概要: 外部ファイルの読み書き方法を示す</p>
 </div>
@@ -475,10 +475,10 @@ Torgersen,-64.77,-64.08
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="output" tabindex="0"><code>+ island_data dispatched
-✔ island_data completed [116ms, 365 B]
+✔ island_data completed [122ms, 365 B]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [332ms, 1 completed, 12 skipped]</code></pre>
+✔ ended pipeline [341ms, 1 completed, 12 skipped]</code></pre>
 </div>
 <p><code>tar_load(island_data)</code> で <code>island_data</code>
 をロードして確認すると、期待通り3つの島が含まれています。</p>
@@ -497,7 +497,7 @@ Torgersen,-64.77,-64.08
 </h3>
 <pre class="output" tabindex="0"><code>+ species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ skipped pipeline [182ms, 13 skipped]</code></pre>
+✔ skipped pipeline [196ms, 13 skipped]</code></pre>
 </div>
 <p>ファイルの内容が変更されたにもかかわらず、ターゲット
 <code>island_data</code> はスキップされました。</p>
@@ -534,10 +534,10 @@ Torgersen,-64.77,-64.08
 <pre class="output" tabindex="0"><code>+ island_file dispatched
 ✔ island_file completed [1ms, 91 B]
 + island_data dispatched
-✔ island_data completed [114ms, 358 B]
+✔ island_data completed [129ms, 358 B]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [432ms, 2 completed, 12 skipped]</code></pre>
+✔ ended pipeline [465ms, 2 completed, 12 skipped]</code></pre>
 </div>
 <p>今回は、<code>targets</code> が期待通り <code>island_data</code>
 を再構築することが分かります。</p>
@@ -574,7 +574,7 @@ Torgersen,-64.77,-64.08
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
 <p>プランの最初にある <code>penguins_csv_file</code> ターゲットに
 <code>tar_file()</code> を使用します：</p>
@@ -592,10 +592,10 @@ Torgersen,-64.77,-64.08
 <pre class="output" tabindex="0"><code>+ penguins_csv_file dispatched
 ✔ penguins_csv_file completed [1ms, 57.98 kB]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [120ms, 10.40 kB]
+✔ penguins_data_raw completed [126ms, 10.40 kB]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [435ms, 2 completed, 12 skipped]</code></pre>
+✔ ended pipeline [470ms, 2 completed, 12 skipped]</code></pre>
 </div>
 </div>
 </div>
@@ -673,8 +673,8 @@ Torgersen,-64.77,-64.08
 <pre class="output" tabindex="0"><code>+ species_summary declared [3 branches]
 + species_predictions declared [3 branches]
 + species_summary_file dispatched
-✔ species_summary_file completed [96ms, 670 B]
-✔ ended pipeline [309ms, 1 completed, 14 skipped]</code></pre>
+✔ species_summary_file completed [100ms, 670 B]
+✔ ended pipeline [317ms, 1 completed, 14 skipped]</code></pre>
 </div>
 <p><code>results</code> フォルダ内の <code>species_summary.csv</code>
 を見て、期待通りであることを確認してください。</p>
@@ -699,7 +699,7 @@ Torgersen,-64.77,-64.08
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
 <p><code>targets</code> は <code>species_summary_file</code>
 が変更された（「無効化された」）ことを検出し、再構築のためにコードを再実行します。これにより、<code>species_summary.csv</code>
@@ -793,8 +793,8 @@ any links that you are not going to use.
   "url": "https://swcarpentry-ja.github.io/targets-workshop/instructor/files.html",
   "identifier": "https://swcarpentry-ja.github.io/targets-workshop/instructor/files.html",
   "dateCreated": "2026-11-27",
-  "dateModified": "2026-11-27",
-  "datePublished": "2026-11-27"
+  "dateModified": "2026-12-01",
+  "datePublished": "2026-12-01"
 }
 
   </script><script>
