@@ -389,7 +389,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>外部ファイルの取り扱い</h1>
-        <p>Last updated on 2026-12-01 |
+        <p>Last updated on 2026-12-08 |
 
         <a href="https://github.com/swcarpentry-ja/targets-workshop/edit/main/episodes/files.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -475,10 +475,10 @@ Torgersen,-64.77,-64.08
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="output" tabindex="0"><code>+ island_data dispatched
-✔ island_data completed [122ms, 365 B]
+✔ island_data completed [76ms, 365 B]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [341ms, 1 completed, 12 skipped]</code></pre>
+✔ ended pipeline [209ms, 1 completed, 12 skipped]</code></pre>
 </div>
 <p><code>tar_load(island_data)</code> で <code>island_data</code>
 をロードして確認すると、期待通り3つの島が含まれています。</p>
@@ -497,7 +497,7 @@ Torgersen,-64.77,-64.08
 </h3>
 <pre class="output" tabindex="0"><code>+ species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ skipped pipeline [196ms, 13 skipped]</code></pre>
+✔ skipped pipeline [113ms, 13 skipped]</code></pre>
 </div>
 <p>ファイルの内容が変更されたにもかかわらず、ターゲット
 <code>island_data</code> はスキップされました。</p>
@@ -532,12 +532,12 @@ Torgersen,-64.77,-64.08
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="output" tabindex="0"><code>+ island_file dispatched
-✔ island_file completed [1ms, 91 B]
+✔ island_file completed [0ms, 91 B]
 + island_data dispatched
-✔ island_data completed [129ms, 358 B]
+✔ island_data completed [72ms, 358 B]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [465ms, 2 completed, 12 skipped]</code></pre>
+✔ ended pipeline [291ms, 2 completed, 12 skipped]</code></pre>
 </div>
 <p>今回は、<code>targets</code> が期待通り <code>island_data</code>
 を再構築することが分かります。</p>
@@ -590,12 +590,12 @@ Torgersen,-64.77,-64.08
 <h3 class="code-label">OUTPUT<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="output" tabindex="0"><code>+ penguins_csv_file dispatched
-✔ penguins_csv_file completed [1ms, 57.98 kB]
+✔ penguins_csv_file completed [0ms, 57.98 kB]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [126ms, 10.40 kB]
+✔ penguins_data_raw completed [77ms, 10.40 kB]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [470ms, 2 completed, 12 skipped]</code></pre>
+✔ ended pipeline [301ms, 2 completed, 12 skipped]</code></pre>
 </div>
 </div>
 </div>
@@ -673,8 +673,8 @@ Torgersen,-64.77,-64.08
 <pre class="output" tabindex="0"><code>+ species_summary declared [3 branches]
 + species_predictions declared [3 branches]
 + species_summary_file dispatched
-✔ species_summary_file completed [100ms, 670 B]
-✔ ended pipeline [317ms, 1 completed, 14 skipped]</code></pre>
+✔ species_summary_file completed [61ms, 669 B]
+✔ ended pipeline [190ms, 1 completed, 14 skipped]</code></pre>
 </div>
 <p><code>results</code> フォルダ内の <code>species_summary.csv</code>
 を見て、期待通りであることを確認してください。</p>
@@ -793,8 +793,8 @@ any links that you are not going to use.
   "url": "https://swcarpentry-ja.github.io/targets-workshop/instructor/files.html",
   "identifier": "https://swcarpentry-ja.github.io/targets-workshop/instructor/files.html",
   "dateCreated": "2026-11-27",
-  "dateModified": "2026-12-01",
-  "datePublished": "2026-12-01"
+  "dateModified": "2026-12-08",
+  "datePublished": "2026-12-08"
 }
 
   </script><script>
