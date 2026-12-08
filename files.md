@@ -64,10 +64,10 @@ Torgersen,-64.77,-64.08
 
 ``` output
 + island_data dispatched
-✔ island_data completed [122ms, 365 B]
+✔ island_data completed [76ms, 365 B]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [341ms, 1 completed, 12 skipped]
+✔ ended pipeline [209ms, 1 completed, 12 skipped]
 ```
 
 `tar_load(island_data)` で `island_data` をロードして確認すると、期待通り3つの島が含まれています。
@@ -82,7 +82,7 @@ tar_make()
 ``` output
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ skipped pipeline [196ms, 13 skipped]
+✔ skipped pipeline [113ms, 13 skipped]
 ```
 
 ファイルの内容が変更されたにもかかわらず、ターゲット `island_data` はスキップされました。
@@ -110,12 +110,12 @@ tar_make()
 
 ``` output
 + island_file dispatched
-✔ island_file completed [1ms, 91 B]
+✔ island_file completed [0ms, 91 B]
 + island_data dispatched
-✔ island_data completed [129ms, 358 B]
+✔ island_data completed [72ms, 358 B]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [465ms, 2 completed, 12 skipped]
+✔ ended pipeline [291ms, 2 completed, 12 skipped]
 ```
 
 今回は、`targets` が期待通り `island_data` を再構築することが分かります。
@@ -151,12 +151,12 @@ tar_plan(
 
 ``` output
 + penguins_csv_file dispatched
-✔ penguins_csv_file completed [1ms, 57.98 kB]
+✔ penguins_csv_file completed [0ms, 57.98 kB]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [126ms, 10.40 kB]
+✔ penguins_data_raw completed [77ms, 10.40 kB]
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
-✔ ended pipeline [470ms, 2 completed, 12 skipped]
+✔ ended pipeline [301ms, 2 completed, 12 skipped]
 ```
 
 ::::::::::::::::::::::::::::::::::
@@ -226,8 +226,8 @@ x
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
 + species_summary_file dispatched
-✔ species_summary_file completed [100ms, 670 B]
-✔ ended pipeline [317ms, 1 completed, 14 skipped]
+✔ species_summary_file completed [61ms, 669 B]
+✔ ended pipeline [190ms, 1 completed, 14 skipped]
 ```
 
 `results` フォルダ内の `species_summary.csv` を見て、期待通りであることを確認してください。

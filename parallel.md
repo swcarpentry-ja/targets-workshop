@@ -190,10 +190,10 @@ tar_plan(
 + species_summary declared [3 branches]
 + species_predictions declared [3 branches]
 ✔ combined_summary completed [4.1s, 371 B]
-✔ combined_predictions completed [4.1s, 24.39 kB]
-✔ species_summary completed [12.1s, 1.11 kB]
-✔ species_predictions completed [12s, 25.84 kB]
-✔ ended pipeline [21.4s, 8 completed, 4 skipped]
+✔ combined_predictions completed [4s, 24.12 kB]
+✔ species_summary completed [12s, 1.11 kB]
+✔ species_predictions completed [12s, 26.08 kB]
+✔ ended pipeline [19.7s, 8 completed, 4 skipped]
 ```
 
 各ターゲット（または分岐したターゲットの各ブランチ）のビルドに約4秒かかっていることに注目してください。

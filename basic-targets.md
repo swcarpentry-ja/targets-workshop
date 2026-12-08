@@ -371,12 +371,12 @@ tar_make()
 
 ``` output
 + penguins_csv_file dispatched
-✔ penguins_csv_file completed [0ms, 74 B]
+✔ penguins_csv_file completed [1ms, 74 B]
 + penguins_data_raw dispatched
-✔ penguins_data_raw completed [129ms, 10.40 kB]
+✔ penguins_data_raw completed [143ms, 10.40 kB]
 + penguins_data dispatched
-✔ penguins_data completed [15ms, 1.61 kB]
-✔ ended pipeline [396ms, 3 completed, 0 skipped]
+✔ penguins_data completed [9ms, 1.61 kB]
+✔ ended pipeline [313ms, 3 completed, 0 skipped]
 ```
 
 おめでとうございます、`targets` を使って最初のワークフローを実行しました！
